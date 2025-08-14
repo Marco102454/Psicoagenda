@@ -1,0 +1,465 @@
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F5F5F5; /* Fondo de contraste */
+    margin: 0;
+    padding: 0;
+}
+
+/* Barra de navegación */
+.navbar {
+    width: 100%;
+    background-color: #faa21f; /* Color para textos importantes */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar-brand {
+    color: #FFFFFF; /* Texto blanco */
+    font-size: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar-menu li {
+    margin-left: 20px;
+}
+
+.navbar-menu a {
+    color: #FFFFFF; /* Texto blanco */
+    text-decoration: none;
+    padding: 8px 16px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.navbar-menu a:hover {
+    background-color: #333333; /* Color principal */
+    color: #FFFFFF; /* Texto blanco */
+    border-radius: 4px;
+}
+
+/* Contenedor principal del dashboard */
+.dashboard-container {
+    padding-top: 80px; /* Para dejar espacio debajo de la barra de navegación */
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Estilos para las secciones del dashboard */
+.seccion {
+    display: none;
+    background-color: #FFFFFF; /* Fondo blanco */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.seccion h1, .seccion h2 {
+    color: #166E3B; /* Color principal */
+    margin-bottom: 15px;
+}
+
+.seccion p {
+    color: #333333; /* Color para textos importantes */
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos para los resúmenes dentro de las secciones */
+.resumen {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.resumen-prox, .resumen-expr, .resumen-notis, .recordatorios {
+    background-color: #CCCCCC; /* Complemento del color principal */
+    padding: 15px;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para el pie de página */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #ffffff; /* Fondo de contraste */
+    height: fit-content;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 18px;
+    color: #166E3B; /* Texto  */
+    z-index: 1000;
+}
+
+.footer-cp {
+    background: #CCCCCC; /* Color de fondo */
+    padding: 10px 0;
+    text-align: center;
+}
+
+.footer-cp p {
+    color: #166E3B; /* Color Principal claro para texto */
+    font-size: 16px;
+    word-spacing: 2px;
+    text-transform: capitalize;
+}
+
+.footer-cp span {
+    text-transform: uppercase;
+    opacity: .4;
+    font-weight: 100;
+}
+
+/* Estilos para el calendario */
+.calendario-container {
+    background-color: #FFFFFF; /* Fondo blanco */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    max-width: 1000px; /* Aumentado de 800px */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.calendario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px; /* Aumentado de 20px */
+}
+
+.calendario-header button {
+    background-color: #166E3B; /* Color principal */
+    color: #FFFFFF; /* Texto blanco */
+    border: none;
+    padding: 12px 20px; /* Aumentado de 10px 15px */
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px; /* Aumentado de 16px */
+    transition: background-color 0.3s ease;
+}
+
+.calendario-header button:hover {
+    background-color: #145A2E; /* Color principal más oscuro */
+}
+
+.calendario-header h3 {
+    font-size: 28px; /* Aumentado de 24px */
+    color: #333333; /* Color para textos importantes */
+}
+
+.calendario-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0;
+    margin-bottom: 20px; /* Aumentado de 15px */
+    border-bottom: 2px solid #FFFFFF; /* Fondo blanco */
+    padding-bottom: 15px; /* Aumentado de 10px */
+}
+
+.calendario-dias div {
+    text-align: center;
+    font-weight: bold;
+    color: #555555; /* Fondo de contraste */
+    font-size: 16px; /* Aumentado de 14px */
+    padding: 15px 0; /* Aumentado de 10px 0 */
+}
+
+#calendario-dias-numeros {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px; /* Aumentado de 1px */
+    background-color: #CCCCCC; /* Complemento del color principal */
+    padding: 2px; /* Aumentado de 1px */
+    border-radius: 4px;
+}
+
+.calendar-day {
+    text-align: center;
+    padding: 15px; /* Aumentado de 10px */
+    background-color: #FFFFFF; /* Fondo blanco */
+    font-size: 18px; /* Aumentado de 16px */
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+}
+
+.calendar-day:hover {
+    background-color: #2AA13C; /* Color principal */
+}
+
+.current-day {
+    background-color: #166E3B; /* Color principal */
+    color: #FFFFFF; /* Texto blanco */
+    font-weight: bold;
+}
+
+#hora-actual {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #166E3B;
+    text-align: center;
+  }
+
+/* Estilos responsivos */
+@media (max-width: 768px) { /* Cambiado de 600px a 768px */
+    .calendario-container {
+        padding: 20px;
+    }
+
+    .calendario-header h3 {
+        font-size: 24px;
+    }
+
+    .calendar-day {
+        padding: 10px;
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SECCION DE CITAS
+
+.citas-container {
+    display: flex;
+    gap: 20px;
+    height: 80vh; 
+    overflow: auto; 
+}
+
+.citas-pendientes, .citas-aprobadas {
+    flex: 1;
+    background-color: #FFFFFF; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.lista-citas {
+    list-style-type: none;
+    padding: 0;
+}
+
+.lista-citas li {
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#lista-citas-pendientes li {
+    background-color: #FFF3CD; 
+    border-left: 5px solid #FFC107; 
+}
+
+#lista-citas-aprobadas li {
+    background-color: #D4EDDA; 
+    border-left: 5px solid #28A745; 
+
+.lista-citas li:hover {
+    opacity: 0.8;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #FFFFFF; 
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 50%;
+    max-width: 400px;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.modal-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btn-aprobar {
+    background-color: #28A745;
+    color: white;
+}
+
+#btn-rechazar {
+    background-color: #DC3545;
+    color: white;
+}
+
+#btn-reprogramar {
+    background-color: #17A2B8;
+    color: white;
+}
+
+#form-aprobar {
+    margin-top: 20px;
+}
+
+#form-aprobar input {
+    margin-right: 10px;
+    padding: 5px;
+}
+
+#btn-confirmar-aprobacion {
+    background-color: #28A745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #AAAAAA; 
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+*/

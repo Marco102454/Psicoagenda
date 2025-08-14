@@ -1,0 +1,28 @@
+/* Navbar */
+.navbar {
+  width: 100%;
+  background-color: rgba(63, 81, 181, 0.9);
+  padding: 12px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #dfe6e9;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agendar Cita</title>
+  <link rel="stylesheet" href="diseños.css/citas.css" />
+  <script type="module" src="scripts/citas.js"></script>
+  <link rel="icon" href="logo.png" type="image/x-icon" />
+</head>
+<body>
+     <nav class="navbar">
+    <ul>
+      <li><a href="inicio.html">Inicio</a></li>
+      <li><a href="#">Agendar Cita</a></li>
+      <li><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+    </ul>
+  </nav>
+  <div class="form-container">
+  <h2>Agendar Cita</h2>
+  <p class="form-subtext">Tus datos son confidenciales. Completa el formulario para agendar una sesión.</p>
+  <form id="cita-form">
+    <label for="nombreUsuario">Nombre completo:</label>
+    <input type="text" id="nombreUsuario" required>
+
+    <label for="emailUsuario">Correo electrónico:</label>
+    <input type="email" id="emailUsuario" required>
+
+    <label for="especialidadSelect">Selecciona una especialidad:</label>
+    <select id="especialidadSelect" required>
+    <option value="">Selecciona una especialidad</option>
+    </select>
+
+    <label for="psicologaSelect">Selecciona una psicóloga:</label>
+    <select id="psicologaSelect" required>
+    <option value="">Selecciona una psicóloga</option>
+    </select>
+
+    <label for="fecha">Fecha:</label>
+    <input type="date" id="fecha" required>
+
+    <label for="hora">Hora:</label>
+    <select id="hora" required>
+      <option value="">Selecciona una hora</option>
+    </select>
+
+    <label for="motivo">Motivo de consulta:</label>
+    <textarea id="motivo" rows="3" required></textarea>
+
+    <button type="submit">Agendar Cita</button>
+    <div id="mensaje-cita"></div>
+  </form>
+</div>
+
+<div class="toast">
+  <div class="toast-content">
+    <span class="message" id="toast-message">Mensaje</span>
+    <span class="close">&times;</span>
+  </div>
+  <div class="progress"></div>
+</div>
+
+
+</body>
+</html>

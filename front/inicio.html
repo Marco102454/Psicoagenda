@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página de Inicio</title>
+  <link rel="stylesheet" href="diseños.css/inicio2.css" />
+  <script type="module" src="scripts/inicio.js"></script>
+  <link rel="icon" href="logo.png" type="image/x-icon" />
+  <script>
+  const token = localStorage.getItem('token');
+  if (!token) {
+    window.location.href = 'index.html'; // Redirige al login si no hay token
+  }
+</script>
+</head>
+<body>
+  <!-- Barra de Navegación -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="agendarcita.html">Agendar Cita</a></li>
+      <li><a href="#" id="logout-btn">Cerrar Sesión</a></li>
+    </ul>
+  </nav>
+  <div class="cita-alerta" id="cita-info"></div>
+
+
+
+  <!-- Contenido principal -->
+  <main class="contenido">
+    <h1>Bienvenido/a a tu espacio</h1>
+    <p>Este es tu panel de inicio. Aquí podrás gestionar tus actividades, recordatorios y mucho más.</p>
+  </main>
+
+</body>
+</html>
